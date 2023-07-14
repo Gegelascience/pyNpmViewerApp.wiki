@@ -15,6 +15,7 @@
 
 ### Unit Test
 - Do unit tests
+- Run CI with Github Actions
 - have a report
 
 
