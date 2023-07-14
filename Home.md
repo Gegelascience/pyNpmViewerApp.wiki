@@ -1,6 +1,3 @@
-# [pyNpmViewerApp](https://github.com/Gegelascience/pyNpmViewerApp)
-
-
 ## Purposes of this repository
 Aims are :
 - to test on a real app example python 3 standard libs.
