@@ -1,6 +1,14 @@
 # pyNpmViewerApp
 
 
-## Purpose of the repository
+## Purposes of this repository
+Aims are :
+- to test on a real app example python 3 standard libs.
+- to test python 3 CI with Github Actions
 
-The aim of this repository is to test in a real app example python standard libs.
+## Execution
+On terminal run
+```bash
+python NpmViewerApp.py
+```
+
