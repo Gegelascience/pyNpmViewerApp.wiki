@@ -4,9 +4,10 @@
 
 - Show the data on UI
 - Take input from the user
+- Customize UI
 
 ### Process
-- Consume NPM REST API to extract package informations
+- Consume JSON REST API
 - Use threading
 
 ### Data Manipulation
