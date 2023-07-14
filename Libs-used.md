@@ -1,15 +1,15 @@
-tkinter
-unittest
-json
-urllib
-typing
-base64
-email.message
-struct
-datetime
-zlib
-enum
-xml.etree
-threading
-webbrowser
-csv
+- [tkinter](https://docs.python.org/fr/3/library/tkinter.html)
+- [unittest](https://docs.python.org/fr/3/library/unittest.html)
+- [json](https://docs.python.org/fr/3/library/json.html)
+- [urllib](https://docs.python.org/fr/3/library/urllib.html)
+- [typing](https://docs.python.org/fr/3/library/typing.html)
+- [base64](https://docs.python.org/fr/3/library/base64.html)
+- [email.message](https://docs.python.org/fr/3/library/email.html)
+- [struct](https://docs.python.org/fr/3/library/struct.html)
+- [datetime](https://docs.python.org/fr/3/library/datetime.html)
+- [zlib](https://docs.python.org/fr/3/library/zlib.html)
+- [enum](https://docs.python.org/fr/3/library/enum.html)
+- [xml.etree](https://docs.python.org/fr/3/library/xml.html)
+- [threading](https://docs.python.org/fr/3/library/threading.html)
+- [webbrowser](https://docs.python.org/fr/3/library/webbrowser.html)
+- [csv](https://docs.python.org/fr/3/library/csv.html)
