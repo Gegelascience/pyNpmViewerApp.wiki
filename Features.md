@@ -1,5 +1,3 @@
-# Features
-
 ## UI
 
 - Show the data on UI
