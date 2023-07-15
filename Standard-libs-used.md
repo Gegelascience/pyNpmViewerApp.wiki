@@ -13,3 +13,5 @@
 - [threading](https://docs.python.org/fr/3/library/threading.html)
 - [webbrowser](https://docs.python.org/fr/3/library/webbrowser.html)
 - [csv](https://docs.python.org/fr/3/library/csv.html)
+- [os](https://docs.python.org/fr/3/library/os.html)
+- [sys](https://docs.python.org/fr/3/library/sys.html)
