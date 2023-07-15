@@ -8,8 +8,16 @@ Aims are :
 This app can show and extract informations about NPM package.
 
 ## Execution
-On terminal run
+
+### App
+
 ```bash
 python NpmViewerApp.py
+```
+
+### Tests
+
+```bash
+python testRunner.py
 ```
 
