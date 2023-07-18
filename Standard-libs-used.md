@@ -15,3 +15,4 @@
 - [csv](https://docs.python.org/fr/3/library/csv.html)
 - [os](https://docs.python.org/fr/3/library/os.html)
 - [sys](https://docs.python.org/fr/3/library/sys.html)
+- [hashlib](https://docs.python.org/fr/3/library/hashlib.html)
