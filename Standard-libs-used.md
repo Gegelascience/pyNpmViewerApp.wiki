@@ -1,5 +1,6 @@
 - [tkinter](https://docs.python.org/fr/3/library/tkinter.html)
 - [unittest](https://docs.python.org/fr/3/library/unittest.html)
+- [unittest.mock](https://docs.python.org/fr/3/library/unittest.mock.html)
 - [json](https://docs.python.org/fr/3/library/json.html)
 - [urllib](https://docs.python.org/fr/3/library/urllib.html)
 - [typing](https://docs.python.org/fr/3/library/typing.html)
