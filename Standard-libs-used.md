@@ -17,3 +17,5 @@
 - [os](https://docs.python.org/fr/3/library/os.html)
 - [sys](https://docs.python.org/fr/3/library/sys.html)
 - [hashlib](https://docs.python.org/fr/3/library/hashlib.html)
+- [re](https://docs.python.org/fr/3/library/re.html)
+- [trace](https://docs.python.org/fr/3/library/trace.html)
