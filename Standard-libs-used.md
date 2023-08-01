@@ -20,3 +20,4 @@
 - [re](https://docs.python.org/fr/3/library/re.html)
 - [trace](https://docs.python.org/fr/3/library/trace.html)
 - [xml.dom.minidom](https://docs.python.org/fr/3/library/xml.dom.minidom.html)
+- [socket](https://docs.python.org/fr/3/library/socket.html)
