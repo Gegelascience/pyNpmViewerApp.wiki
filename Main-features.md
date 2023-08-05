@@ -10,7 +10,8 @@
 
 ## Data Manipulation
 - Save data on text file (csv)
-- Save data on structured file (xml)
+- Save data on structured file (svg so xml format)
+- generate png file
 
 ## Unit Test
 - Do unit tests
