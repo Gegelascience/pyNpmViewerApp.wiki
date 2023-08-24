@@ -23,3 +23,4 @@
 - [socket](https://docs.python.org/fr/3/library/socket.html)
 - [configparser](https://docs.python.org/fr/3/library/configparser.html)
 - [copy](https://docs.python.org/fr/3/library/copy.html)
+- [dataclasses](https://docs.python.org/fr/3/library/dataclasses.html)
