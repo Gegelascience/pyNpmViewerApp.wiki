@@ -8,12 +8,11 @@
 |[typing](https://docs.python.org/fr/3/library/typing.html)|typing helper|
 |[base64](https://docs.python.org/fr/3/library/base64.html)|base 64 parser|
 |[email.message](https://docs.python.org/fr/3/library/email.html)|http header parser|
+|[struct](https://docs.python.org/fr/3/library/struct.html)|bytes management|
+|[datetime](https://docs.python.org/fr/3/library/datetime.html)|date helper|
+|[zlib](https://docs.python.org/fr/3/library/zlib.html)|compression helper|
+|[enum](https://docs.python.org/fr/3/library/enum.html)|enum helper|
 
-
-- [struct](https://docs.python.org/fr/3/library/struct.html)
-- [datetime](https://docs.python.org/fr/3/library/datetime.html)
-- [zlib](https://docs.python.org/fr/3/library/zlib.html)
-- [enum](https://docs.python.org/fr/3/library/enum.html)
 - [xml.etree](https://docs.python.org/fr/3/library/xml.html)
 - [threading](https://docs.python.org/fr/3/library/threading.html)
 - [webbrowser](https://docs.python.org/fr/3/library/webbrowser.html)
