@@ -5,11 +5,11 @@
 |[unittest.mock](https://docs.python.org/fr/3/library/unittest.mock.html)|mock test|
 |[json](https://docs.python.org/fr/3/library/json.html)|json parser|
 |[urllib](https://docs.python.org/fr/3/library/urllib.html)|http request|
+|[typing](https://docs.python.org/fr/3/library/typing.html)|typing helper|
+|[base64](https://docs.python.org/fr/3/library/base64.html)|base 64 parser|
+|[email.message](https://docs.python.org/fr/3/library/email.html)|http header parser|
 
 
-- [typing](https://docs.python.org/fr/3/library/typing.html)
-- [base64](https://docs.python.org/fr/3/library/base64.html)
-- [email.message](https://docs.python.org/fr/3/library/email.html)
 - [struct](https://docs.python.org/fr/3/library/struct.html)
 - [datetime](https://docs.python.org/fr/3/library/datetime.html)
 - [zlib](https://docs.python.org/fr/3/library/zlib.html)
