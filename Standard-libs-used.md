@@ -12,14 +12,17 @@
 |[datetime](https://docs.python.org/fr/3/library/datetime.html)|date helper|
 |[zlib](https://docs.python.org/fr/3/library/zlib.html)|compression helper|
 |[enum](https://docs.python.org/fr/3/library/enum.html)|enum helper|
+|[xml.etree](https://docs.python.org/fr/3/library/xml.html)|xml etree parser|
+|[threading](https://docs.python.org/fr/3/library/threading.html)|thread management|
+|[webbrowser](https://docs.python.org/fr/3/library/webbrowser.html)|open url on browser|
+|[csv](https://docs.python.org/fr/3/library/csv.html)|csv parser|
+|[os](https://docs.python.org/fr/3/library/os.html)|os helper|
+|[sys](https://docs.python.org/fr/3/library/sys.html)|system helper|
+|[hashlib](https://docs.python.org/fr/3/library/hashlib.html)|integrity check helper|
 
-- [xml.etree](https://docs.python.org/fr/3/library/xml.html)
-- [threading](https://docs.python.org/fr/3/library/threading.html)
-- [webbrowser](https://docs.python.org/fr/3/library/webbrowser.html)
-- [csv](https://docs.python.org/fr/3/library/csv.html)
-- [os](https://docs.python.org/fr/3/library/os.html)
-- [sys](https://docs.python.org/fr/3/library/sys.html)
-- [hashlib](https://docs.python.org/fr/3/library/hashlib.html)
+
+- 
+- 
 - [re](https://docs.python.org/fr/3/library/re.html)
 - [trace](https://docs.python.org/fr/3/library/trace.html)
 - [xml.dom.minidom](https://docs.python.org/fr/3/library/xml.dom.minidom.html)
