@@ -3,11 +3,10 @@
 |[tkinter](https://docs.python.org/fr/3/library/tkinter.html) | GUI|
 |[unittest](https://docs.python.org/fr/3/library/unittest.html)|unit test|
 |[unittest.mock](https://docs.python.org/fr/3/library/unittest.mock.html)|mock test|
+|[json](https://docs.python.org/fr/3/library/json.html)|json parser|
+|[urllib](https://docs.python.org/fr/3/library/urllib.html)|http request|
 
 
-- 
-- [json](https://docs.python.org/fr/3/library/json.html)
-- [urllib](https://docs.python.org/fr/3/library/urllib.html)
 - [typing](https://docs.python.org/fr/3/library/typing.html)
 - [base64](https://docs.python.org/fr/3/library/base64.html)
 - [email.message](https://docs.python.org/fr/3/library/email.html)
