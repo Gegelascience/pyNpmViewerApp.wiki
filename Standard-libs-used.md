@@ -27,5 +27,5 @@
 |[copy](https://docs.python.org/fr/3/library/copy.html)|copy module|
 |[dataclasses](https://docs.python.org/fr/3/library/dataclasses.html)|class initialization helper|
 |[io](https://docs.python.org/fr/3/library/io.html)|stream module|
-
+|[statistics](https://docs.python.org/fr/3/library/statistics.html)|statistics functions|
 
