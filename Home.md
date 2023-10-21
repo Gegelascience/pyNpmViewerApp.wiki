@@ -12,7 +12,7 @@ This app can show and extract informations about NPM package.
 ### App
 
 ```bash
-python NpmViewerApp.py
+python appRunner.py
 ```
 
 ### Tests
