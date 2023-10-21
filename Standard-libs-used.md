@@ -28,4 +28,5 @@
 |[dataclasses](https://docs.python.org/fr/3/library/dataclasses.html)|class initialization helper|
 |[io](https://docs.python.org/fr/3/library/io.html)|stream module|
 |[statistics](https://docs.python.org/fr/3/library/statistics.html)|statistics functions|
+|[argparse](https://docs.python.org/fr/3/library/argparse.html)|inputs command parser|
 
